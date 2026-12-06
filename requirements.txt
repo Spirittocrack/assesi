@@ -1,0 +1,4 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+pandas>=2.2,<3.1
+matplotlib>=3.8,<4
+requests>=2.31,<3
